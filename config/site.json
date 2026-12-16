@@ -1,0 +1,47 @@
+{
+  "siteName": "ЗЕРНО & БЕЙКЛ",
+  "siteSubtitle": "ПЕКАРНЯ И КОФЕЙНЯ СВОЕЙ ОБЖАРКИ",
+  "monogram": "ЗБ",
+  "domain": "https://example.ru",
+  "lang": "ru",
+  "theme": {
+    "bgColor": "#FAF7F2",
+    "surfaceColor": "#F2EAE0",
+    "slateColor": "#23353D",
+    "accentColor": "#D96B43",
+    "accentHover": "#C05933",
+    "darkColor": "#1E1C1A",
+    "textColor": "#1E1C1A",
+    "mutedColor": "#635D56",
+    "borderColor": "#E2D9CE"
+  },
+  "contacts": {
+    "phone": "+7 (495) 445-29-99",
+    "phoneRaw": "+74954452999",
+    "telegram": "https://t.me/username",
+    "whatsapp": "https://wa.me/74954452999",
+    "locations": [
+      {
+        "name": "Тверская",
+        "address": "Москва, ул. Тверская, д. 12 (вход с Мамоновского пер.)",
+        "hours": "Ежедневно · 08:00 – 23:00"
+      },
+      {
+        "name": "Патриаршие",
+        "address": "Москва, Малый Козихинский пер., д. 7",
+        "hours": "Ежедневно · 08:30 – 23:00"
+      }
+    ],
+    "reviewsUrl": "https://yandex.ru/maps"
+  },
+  "form": {
+    "provider": "web3forms",
+    "accessKey": "ВСТАВИТЬ_ПУБЛИЧНЫЙ_КЛЮЧ_WEB3FORMS",
+    "successMessage": "Заявка принята. Администратор свяжется с вами в течение 10 минут."
+  },
+  "legal": {
+    "ownerName": "ИП Иванов Иван Иванович",
+    "inn": "770000000000",
+    "email": "info@example.ru"
+  }
+}
