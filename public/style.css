@@ -633,3 +633,90 @@ h2 {
   .order-form { padding: 20px; }
   .cookie-notice { left: 12px; right: 12px; bottom: 12px; max-width: none; }
 }
+
+/* Industrial Dark B2B Theme Overrides (SpaceX / Figure / Lockheed style) */
+html.theme-tech body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+html.theme-tech h1,
+html.theme-tech h2,
+html.theme-tech .brand-title,
+html.theme-tech .poster-body h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.025em;
+}
+
+html.theme-tech blockquote {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+html.theme-tech .kicker,
+html.theme-tech .row-code,
+html.theme-tech .fact-val,
+html.theme-tech .poster-top,
+html.theme-tech .poster-footer,
+html.theme-tech .row-price,
+html.theme-tech .monogram {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+html.theme-tech .monogram {
+  border-radius: 4px;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+html.theme-tech .hero-card {
+  border-radius: 2px;
+  background: linear-gradient(180deg, rgba(22, 27, 34, 0.92) 0%, rgba(11, 13, 16, 0.96) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html.theme-tech .promos-arch {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #0E1217;
+}
+
+html.theme-tech .poster-card {
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+html.theme-tech .poster-dark { background: #10141A; color: #F3F5F8; }
+html.theme-tech .poster-slate { background: #161C24; color: #F3F5F8; }
+html.theme-tech .poster-cream { background: #1C232D; color: #F3F5F8; }
+html.theme-tech .poster-cream .poster-badge { background: rgba(255, 255, 255, 0.1); }
+html.theme-tech .poster-cream .poster-footer { border-top-color: rgba(255, 255, 255, 0.12); }
+html.theme-tech .poster-terracotta { background: #FF5500; color: #FFFFFF; border-color: #FF5500; }
+
+html.theme-tech .catalog-table { border-top-color: var(--text); }
+
+html.theme-tech .order-form {
+  border-radius: 4px;
+  background: #12161C;
+}
+
+html.theme-tech .order-form input[type="text"],
+html.theme-tech .order-form textarea {
+  background: #0B0D10;
+  color: #F3F5F8;
+  border-color: var(--border);
+  border-radius: 4px;
+}
+
+html.theme-tech .cookie-notice {
+  background: #12161C;
+  border-color: var(--border);
+  border-radius: 4px;
+}
